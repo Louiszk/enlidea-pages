@@ -10,7 +10,7 @@ export default function App() {
       
       {/* Status Badge */}
       <div className="absolute top-8 left-8 flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-bold tracking-widest uppercase z-20">
-        V1.0 Code Released
+        V1.1 Released • MIT License
       </div>
 
       {/* Contact info */}
@@ -27,7 +27,7 @@ export default function App() {
       <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-150 h-150 bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-125 h-125 bg-blue-600/10 rounded-full blur-[100px] pointer-events-none" />
 
-      <main className="max-w-4xl w-full flex flex-col items-center text-center z-10 space-y-8">
+      <main className="max-w-4xl w-full flex flex-col items-center text-center z-10 space-y-8 mt-24 sm:mt-0">
         
         {/* Hero Copy */}
         <div className="space-y-2">
