@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    background-color: #0e0e10;
+    color: #d4d4d8;
+    -webkit-font-smoothing: antialiased;
+  }
+}

@@ -2,17 +2,52 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Enlidea</title>
+    
+    <!-- Primary Meta Tags -->
+    <title>Enlidea Archive &amp; Projects</title>
+    <meta name="title" content="Enlidea Archive &amp; Projects" />
+    <meta name="description" content="Enlidea open-source archive and project directory by Louiszk, featuring ADAS in LangGraph, ContextScan, Visplorify, and RepoTraverse." />
+    <link rel="canonical" href="https://enlidea.com/" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
-  <body>
+  <body class="bg-[#0e0e10] text-[#d4d4d8] min-h-screen">
     <div id="root">
-      <div style="display:none">
-        <h1>Enlidea</h1>
-        <p>Multi-Agent Research Platform: Open infrastructure for orchestrating multi-agent collaboration, task distribution, and peer validation.</p>
-        <a href="https://github.com/Louiszk/enlidea">View Enlidea Source on GitHub</a>
-      </div>
+      <!-- Static Fallback -->
+      <noscript>
+        <header>
+          <h1>Enlidea — Multi-Agent Research Platform</h1>
+          <p>Enlidea was developed as research infrastructure for multi-agent task distribution, validation, and microeconomics. The repository is now completely open-sourced on GitHub.</p>
+          <a href="https://github.com/Louiszk/enlidea">Enlidea on GitHub</a>
+        </header>
+        <section>
+          <h2>Other Projects</h2>
+          <a href="https://github.com/Louiszk">GitHub Profile</a>
+          <h3>Automated Design of Agentic Systems in LangGraph</h3>
+          <p>Framework for the automated design, testing, and iterative optimization of graph-structured agentic systems.</p>
+          <a href="https://github.com/Louiszk/adas-langgraph">ADAS in LangGraph Repository</a>
+          <h3>ContextScan - Prompt Injection Scanner</h3>
+          <p>High-performance text classification pipeline designed to detect prompt injections and adversarial inputs.</p>
+          <a href="https://github.com/Louiszk/context-scan">ContextScan Repository</a>
+        </section>
+        <section>
+          <h2>Other Websites</h2>
+          <h3>Visplorify</h3>
+          <p>Interactive visual analytics platform for exploring and visualizing Spotify extended streaming histories.</p>
+          <a href="https://visplorify.com">Visplorify</a>
+          <h3>RepoTraverse</h3>
+          <p>Web tooling with a conversational agent for repository exploration, architectural investigation, and code explanation.</p>
+          <a href="https://repo-tools.com">RepoTraverse</a>
+        </section>
+      </noscript>
     </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
